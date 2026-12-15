@@ -7,6 +7,6 @@
   "grant_types": ["authorization_code", "refresh_token"],
   "redirect_uris": ["com.ffxxi:/callback"],
   "response_types": ["code"],
-  "scope": "atproto transition:generic transition:email",
+  "scope": "atproto transition:generic transition:email transition:chat.bsky",
   "token_endpoint_auth_method": "none"
 }
